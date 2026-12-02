@@ -8,7 +8,7 @@ I’m David Cannan (Cdaprod), a self-taught software and systems engineer. I sta
 
 *Rendered from the saved V24 lid/base exports and positioned PCB/component geometry. The assembly is a computational review candidate; physical fit and manufacturing are unverified.*
 
-The generator is now a standalone Python library, CLI, and local browser for making seeded Voronoi relief meshes. The enclosure and its CAD history remain separate from the reusable software.
+The generator is now a standalone Python library, CLI, and local browser for making seeded Voronoi relief meshes. The enclosure and its CAD history remain separate from the reusable software. The stable editable enclosure master and mechanical exports are maintained in [Cdaprod/doesbot-cnc-enclosure](https://github.com/Cdaprod/doesbot-cnc-enclosure).
 
 ## The hardware that started it
 
